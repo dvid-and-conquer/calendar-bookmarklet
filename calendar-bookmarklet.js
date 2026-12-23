@@ -1,7 +1,7 @@
 javascript: (async function () {
     const EVENT_CHIPS_SELECTOR = '[data-eventchip]:not([data-stacked-layout-chip-container="true"])';
     const DELETE_BUTTON_SELECTOR = 'button[aria-label="Delete event"]';
-    const DELETE_DIALOG_SELECTOR = 'div[role="dialog"]:not([data-chips-dialog="true"])'
+    const DELETE_DIALOG_SELECTOR = 'div[role="dialog"]:not([data-chips-dialog="true"])';
     const OPTION_INPUT_SELECTOR = 'input[type="radio"]';
     const OK_BUTTON_SELECTOR = 'button[data-mdc-dialog-action="ok"]';
 
